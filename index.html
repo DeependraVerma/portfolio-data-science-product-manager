@@ -29,18 +29,18 @@
 
 <section class="band deep plat" id="work">
 <span class="orb o3" data-p="-.12" aria-hidden="true"></span>
-<div class="intro"><h2>One enterprise platform for agents, code, model APIs and fine-tuning</h2>
+<div class="intro"><h2>One enterprise platform for agents, code, multi-model APIs and fine-tuning</h2>
 <p class="lead">This is my current work. I lead the team, designed the architecture and own the product direction and roadmap. Here is what it does, in general terms.</p></div>
 <div class="stack">
-<article class="c1"><div><h3>AI agent workspace</h3><p>Hand over a task and get finished work back. AI agents plan the steps, use connected tools and deliver the final document.</p><p>It works on the web and on the desktop.</p></div>
+<article class="c1"><div><h3>Multi-agent application</h3><p>Hand over a task and get finished work back. Specialist agents plan long-running work, split it, use tools and memory, and deliver the final document.</p></div>
 <div class="mock" aria-hidden="true"><b>Compare three vendors and write a report</b><ul class="steps"><li class="ok">Plan the work</li><li class="ok">Researcher reads each website</li><li class="ok">Analyst builds the comparison</li><li class="on">Writer drafts the report</li></ul><span class="file">vendor-report.docx</span></div></article>
-<article class="c2"><div><h3>AI coding assistant</h3><p>It helps developers write and edit code inside the editor they already use.</p><p>Every change is open to review and easy to undo.</p></div>
+<article class="c2"><div><h3>AI coding agent</h3><p>It plans and edits code inside the editor developers already use.</p><p>Every change can be reviewed, approved or undone.</p></div>
 <div class="mock diff" aria-hidden="true"><b>pricing.py</b><code>def total(items):</code><code class="del">- return sum(i.price for i in items)</code><code class="add">+ return sum(i.price * i.qty</code><code class="add">+            for i in items)</code><p class="acts"><span>Accept</span><span>Reject</span></p></div></article>
-<article class="c3"><div><h3>LLM API platform</h3><p>One secure API gives teams access to several language models, for text and images.</p><p>Access control and usage tracking are built in.</p></div>
-<div class="mock" aria-hidden="true"><b>What happens to a request</b><ol class="flow"><li>Access checked</li><li>Sent to a language model</li><li>Answer returned</li><li>Usage recorded</li></ol></div></article>
-<article class="c4"><div><h3>Model fine-tuning service</h3><p>Teams adapt open-weight models to their own data.</p><p>The service guides them through data checks, shows training progress and compares the result with the original model.</p></div>
+<article class="c3"><div><h3>Multi-model API platform</h3><p>One API for language, vision, image and video models, including diffusion models. It works with common SDKs and agent frameworks.</p><p>It covers model routing, streaming, tool calling and structured outputs.</p></div>
+<div class="mock" aria-hidden="true"><b>What happens to a request</b><ol class="flow"><li>Request received</li><li>Routed to a suitable model</li><li>Tools called if needed</li><li>Answer streamed back</li></ol></div></article>
+<article class="c4"><div><h3>Model fine-tuning service</h3><p>Teams fine-tune open-weight models with LoRA, without writing code.</p><p>The service checks the data, shows training metrics and compares the result with the base model.</p></div>
 <div class="mock" aria-hidden="true"><b>Loss during training</b><svg viewBox="0 0 360 190"><path d="M10 175H350" stroke="#9ab8b3" stroke-width="2"/><path d="M12 22C60 95 110 128 175 142S300 158 348 161" fill="none" stroke="#04201d" stroke-width="5"/><path d="M12 30C60 88 110 108 175 116S300 124 348 122" fill="none" stroke="#d92b2b" stroke-width="5"/><text x="348" y="110" text-anchor="end" fill="#b31f1f">Validation</text><text x="250" y="148" text-anchor="end" fill="#04201d" dy="20">Training</text></svg></div></article>
-<article class="c5"><div><h3>AI safety and governance</h3><p>Sensitive actions wait for a person to approve them.</p><p>Work runs in an isolated environment and leaves an audit trail.</p></div>
+<article class="c5"><div><h3>Harness engineering</h3><p>The layer around the models that makes agents reliable: context and memory, tool use, permissions and checkpoints.</p><p>It also covers evaluation and recovery from errors.</p></div>
 <div class="mock" aria-hidden="true"><b>Send this report to the client?</b><p>This action needs your approval.</p><p class="acts"><span>Approve</span><span>Not now</span></p></div></article>
 </div>
 <p class="note">The panels are simplified illustrations, not screens from the product.</p>
@@ -48,21 +48,21 @@
 
 <section class="band" id="legal">
 <h2>A legal AI product that gives lawyers their hours back</h2>
-<p class="lead">I led it end to end: market research, architecture, interface design, model training and launch. It cut contract drafting and review from hours to minutes, and runs on the client’s own servers to keep documents private.</p>
+<p class="lead">I led it end to end: market research, architecture, interface design, model training and launch. It cut contract drafting and review from hours to minutes, and can run fully air-gapped to keep documents private.</p>
 <div class="how" style="margin-top:48px">
-<div><h3>Contract drafting</h3><p>Generates first drafts of legal agreements with a language model trained for the legal domain.</p></div>
-<div><h3>Contract review and audit</h3><p>AI agents check each clause, suggest edits, flag missing clauses and return a marked-up document.</p></div>
-<div><h3>Litigation research</h3><p>Answers questions across large collections of legal documents, scans included, and cites the source page.</p></div>
+<div><h3>Agentic contract drafting</h3><p>An agent workflow drafts agreements with connected tools and an LLM we pre-trained further and fine-tuned on legal text.</p></div>
+<div><h3>Agentic review and audit</h3><p>Multiple agents redline each clause, propose missing clauses and return tracked changes in the original format.</p></div>
+<div><h3>Litigation research agent</h3><p>Agentic RAG with hybrid search and reranking over large legal collections, scans included, citing the source page.</p></div>
 </div>
 </section>
 
 <section class="band pale others">
 <h2>Other AI products I’ve delivered</h2>
 <dl>
-<div><dt>Medical assistant</dt><dd>Answers medical questions using an open medical language model.</dd></div>
-<div><dt>RFP generation</dt><dd>Drafts proposal documents with a fine-tuned language model and automated calculations.</dd></div>
-<div><dt>RFP analysis and bill of materials</dt><dd>AI agents read an RFP, match it to product data and recommend several bill-of-materials options.</dd></div>
-<div><dt>No-code chatbot builder</dt><dd>People build chatbots grounded in their own documents without writing code.</dd></div>
+<div><dt>Medical assistant</dt><dd>Built on an open medical language model.</dd></div>
+<div><dt>RFP generation</dt><dd>A fine-tuned LLM in an agentic workflow, with a dedicated tool for exact calculation.</dd></div>
+<div><dt>RFP analysis and bill of materials</dt><dd>A multi-agent pipeline using hybrid RAG, a vision-language model and text-to-SQL to recommend several options.</dd></div>
+<div><dt>No-code chatbot builder</dt><dd>People build document-grounded chatbots and choose the chunking, embeddings, vector database and model.</dd></div>
 </dl>
 </section>
 
