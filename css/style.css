@@ -22,7 +22,7 @@ nav{display:flex;gap:26px;overflow-x:auto}
 .hero{background:var(--teal);display:grid;grid-template-columns:1.12fr .88fr;gap:3vw;padding:0 var(--gut);align-items:end;overflow:hidden}
 .say{align-self:center;padding:40px 0 64px;max-width:720px}
 .say p{font-size:19px;margin-top:24px;max-width:54ch}
-.hero img{width:auto;max-height:min(80vh,760px);margin:0 auto;object-fit:contain;object-position:bottom}
+.hero img{width:100%;height:auto;max-height:min(80vh,760px);margin:0 auto;object-fit:contain;object-position:bottom}
 .go{display:flex;flex-wrap:wrap;gap:12px}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;background:var(--ink);color:#fff;border:2px solid var(--ink);font:700 17px/1 "Schibsted Grotesk",system-ui,sans-serif;text-decoration:none;cursor:pointer}
 .btn:hover{background:var(--deep)}
