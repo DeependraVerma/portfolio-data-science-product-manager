@@ -21,13 +21,32 @@
 <header class="top"><a class="me" href="#home">Deependra Verma</a>
 <nav aria-label="Main"><a href="#work">Work</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#writing">Writing</a><a href="#contact">Contact</a></nav></header>
 <main id="main">
-<section class="hero" id="home"><div class="say">
+<section class="hero" id="home"><span class="orb o1" data-p="-.10" aria-hidden="true"></span><span class="orb o2" data-p=".22" aria-hidden="true"></span><span class="giant" data-p=".34" aria-hidden="true">AI</span><div class="say" data-p=".16">
 <h1>I lead teams that take AI products from first architecture to production.</h1>
 <p>I’m Deependra Verma, Senior Team Lead – AI at Netweb Technologies in Gurugram, India. I work on AI agents, retrieval, model training and on-premise deployment. I’m open to relocating.</p>
 <p class="go"><a class="btn" href="Deependra_Verma_Resume.pdf" download>Download resume</a><a class="btn alt" href="#contact">Get in touch</a></p>
-</div><img src="img/deependra-verma-portrait.webp" width="953" height="953" alt="Deependra Verma, smiling, in glasses, a navy blazer and a white shirt" fetchpriority="high"></section>
+</div><img src="img/deependra-verma-portrait.webp" width="953" height="953" alt="Deependra Verma, smiling, in glasses, a navy blazer and a white shirt" fetchpriority="high" data-p=".07"></section>
 
-<section class="band" id="work">
+<section class="band deep plat" id="work">
+<span class="orb o3" data-p="-.12" aria-hidden="true"></span>
+<div class="intro"><h2>One enterprise platform for agents, code, model APIs and fine-tuning</h2>
+<p class="lead">This is my current work. I lead the team, designed the architecture and own the product direction and roadmap. One account and one credit balance cover every product. The project is confidential, so I don’t name it here.</p></div>
+<div class="stack">
+<article class="c1"><div><h3>AI agent workspace</h3><p>Hand over a task and get finished work back. Specialist agents plan and work in parallel, with reusable skills, MCP tools, memory and scheduled jobs.</p><p>Runs in the browser and on Windows, macOS and Linux, and connects to 10 messaging channels. It delivers Word, Excel, PowerPoint and PDF files.</p></div>
+<div class="mock" aria-hidden="true"><b>Compare three vendors and write a report</b><ul class="steps"><li class="ok">Plan the work</li><li class="ok">Researcher reads each website</li><li class="ok">Analyst builds the comparison</li><li class="on">Writer drafts the report</li></ul><span class="file">vendor-report.docx</span></div></article>
+<article class="c2"><div><h3>AI coding agent for VS Code</h3><p>It edits a repository through native diffs, so a developer reviews each change in the editor they already use.</p><p>Plan mode, permission levels and checkpoints decide how far it goes alone. Any change can be undone or rewound.</p></div>
+<div class="mock diff" aria-hidden="true"><b>pricing.py</b><code>def total(items):</code><code class="del">- return sum(i.price for i in items)</code><code class="add">+ return sum(i.price * i.qty</code><code class="add">+            for i in items)</code><p class="acts"><span>Accept</span><span>Reject</span></p></div></article>
+<article class="c3"><div><h3>LLM API gateway</h3><p>One endpoint for self-hosted models, compatible with both the OpenAI and Anthropic formats, so existing tools connect without a rewrite.</p><p>It handles streaming, tool calling, structured outputs and vision, and picks a model to suit the task.</p></div>
+<div class="mock" aria-hidden="true"><b>What happens to a request</b><ol class="flow"><li>API key checked</li><li>Rate limit applied</li><li>Routed to the right model</li><li>Answer streamed back</li><li>Tokens counted and billed</li></ol></div></article>
+<article class="c4"><div><h3>Self-service fine-tuning</h3><p>Teams train LoRA adapters on open-weight models, including ones imported from Hugging Face.</p><p>The platform checks the dataset, estimates the cost first, shows live training metrics, warns about over-fitting and compares the result with the base model.</p></div>
+<div class="mock" aria-hidden="true"><b>Loss during training</b><svg viewBox="0 0 360 190"><path d="M10 175H350" stroke="#9ab8b3" stroke-width="2"/><path d="M12 22C60 95 110 128 175 142S300 158 348 161" fill="none" stroke="#04201d" stroke-width="5"/><path d="M12 30C60 88 110 108 175 116S300 124 348 122" fill="none" stroke="#d92b2b" stroke-width="5"/><text x="348" y="110" text-anchor="end" fill="#b31f1f">Validation</text><text x="250" y="148" text-anchor="end" fill="#04201d" dy="20">Training</text></svg></div></article>
+<article class="c5"><div><h3>Safety controls</h3><p>Each action is rated for risk before it runs. Risky ones wait for a person, and dangerous ones are blocked.</p><p>Commands run in a sandbox, instructions hidden in untrusted content are guarded against, and audit logs leave secrets out.</p></div>
+<div class="mock" aria-hidden="true"><b>Write 240 rows to the sales database?</b><p>This changes data outside the project folder.</p><p class="acts"><span>Allow once</span><span>Always allow</span><span>Don’t allow</span></p></div></article>
+</div>
+<p class="note">The panels are simplified illustrations, not screens from the product.</p>
+</section>
+
+<section class="band" id="legal">
 <h2>A legal AI product that gives lawyers their hours back</h2>
 <p class="lead">I led it end to end: market research, architecture, interface design, model training and launch. It can run fully air-gapped, so client documents can stay on the client’s own servers.</p>
 <div class="bars" role="img" aria-label="Contract drafting fell from about 2 hours to about 10 minutes. Contract review fell from about 2 hours to about 35 minutes.">
@@ -41,10 +60,9 @@
 </div>
 </section>
 
-<section class="band deep">
+<section class="band pale others">
 <h2>Other AI products I’ve delivered</h2>
 <dl>
-<div><dt>Enterprise AI platform</dt><dd>My current work. I lead the team and own the architecture and roadmap, across agents, a coding assistant, model APIs and fine-tuning. The project is confidential.</dd></div>
 <div><dt>Medical assistant</dt><dd>An AI medical assistant built with MedGemma, Google’s open medical model.</dd></div>
 <div><dt>Proposal writing</dt><dd>Llama 3.1 70B fine-tuned with QLoRA to draft RFPs, with a separate tool for exact calculation. Productivity rose by 80%.</dd></div>
 <div><dt>Bills of materials from RFPs</dt><dd>Agents read an RFP, query parts data and propose five candidate bills of materials. Quantization improved inference efficiency by 65%.</dd></div>
@@ -55,11 +73,11 @@
 
 <section class="band" id="experience">
 <h2>Experience</h2>
-<ol class="thread"><li><div><h3>Netweb Technologies India Ltd.</h3><p class="when">Jul 2026 – present</p></div><div><p class="role">Senior Team Lead – AI</p><p>Lead the architecture, product direction and roadmap of an enterprise AI platform.</p></div></li><li><div><h3>Netweb Technologies India Ltd.</h3><p class="when">Aug 2024 – Jul 2026</p></div><div><p class="role">Team Lead – AI</p><p>Led 16 people: 10 AI engineers, 3 AI researchers, 2 frontend engineers and 1 DevOps engineer. Took a legal AI product from market research to launch.</p></div></li><li><div><h3>Careers360</h3><p class="when">Dec 2022 – Aug 2024</p></div><div><p class="role">Product Operations Associate</p><p>Led 10+ generative AI projects. A RAG chatbot, book recommender and document tools raised traffic and registrations by 55%.</p></div></li><li><div><h3>Careers360</h3><p class="when">Jan 2022 – Dec 2022</p></div><div><p class="role">Student Success Manager</p></div></li><li><div><h3>Toppr</h3><p class="when">Jul 2021 – Jan 2022</p></div><div><p class="role">Team Lead</p><p>Managed 18+ people who resolved 520,000+ student questions with a 90% satisfaction rate.</p></div></li><li><div><h3>Careers360</h3><p class="when">Jul 2019 – Jul 2021</p></div><div><p class="role">Subject Matter Expert</p><p>Created learning content and mentored students.</p></div></li><li><div><h3>Toppr</h3><p class="when">Jan 2019 – Jul 2019</p></div><div><p class="role">Subject Matter Expert</p><p>Created learning content and resolved subject questions.</p></div></li><li><div><h3>Moeff Technologies</h3><p class="when">Jun 2016 – Jun 2018</p></div><div><p class="role">Design Engineer</p></div></li></ol>
+<ol class="thread" id="thread"><li><div><h3>Netweb Technologies India Ltd.</h3><p class="when">Jul 2026 – present</p></div><div><p class="role">Senior Team Lead – AI</p><p>Lead the architecture, product direction and roadmap of an enterprise AI platform.</p></div></li><li><div><h3>Netweb Technologies India Ltd.</h3><p class="when">Aug 2024 – Jul 2026</p></div><div><p class="role">Team Lead – AI</p><p>Led 16 people: 10 AI engineers, 3 AI researchers, 2 frontend engineers and 1 DevOps engineer. Took a legal AI product from market research to launch.</p></div></li><li><div><h3>Careers360</h3><p class="when">Dec 2022 – Aug 2024</p></div><div><p class="role">Product Operations Associate</p><p>Led 10+ generative AI projects. A RAG chatbot, book recommender and document tools raised traffic and registrations by 55%.</p></div></li><li><div><h3>Careers360</h3><p class="when">Jan 2022 – Dec 2022</p></div><div><p class="role">Student Success Manager</p></div></li><li><div><h3>Toppr</h3><p class="when">Jul 2021 – Jan 2022</p></div><div><p class="role">Team Lead</p><p>Managed 18+ people who resolved 520,000+ student questions with a 90% satisfaction rate.</p></div></li><li><div><h3>Careers360</h3><p class="when">Jul 2019 – Jul 2021</p></div><div><p class="role">Subject Matter Expert</p><p>Created learning content and mentored students.</p></div></li><li><div><h3>Toppr</h3><p class="when">Jan 2019 – Jul 2019</p></div><div><p class="role">Subject Matter Expert</p><p>Created learning content and resolved subject questions.</p></div></li><li><div><h3>Moeff Technologies</h3><p class="when">Jun 2016 – Jun 2018</p></div><div><p class="role">Design Engineer</p></div></li></ol>
 <div class="edu"><h3>Education</h3><p>M.Tech, National Institute of Technology (NIT) Patna, 2016</p><p>Professional Certification in Data Science, Purdue University, 2023</p><p>GATE 2017: All India Rank 950, 99.58 percentile</p></div>
 </section>
 
-<section class="band pale" id="projects">
+<section class="band pale" id="projects"><span class="orb o4" data-p="-.14" aria-hidden="true"></span>
 <div class="feat"><div><h2>Can a small model learn to use feedback?</h2>
 <p>RL2F is my open research project. A 1B model learns from code errors and a teacher’s critique, then faces tools it was never trained on.</p>
 <p>Across 10 runs, SQL solve rate averaged 77.6%, against 75.2% for the untrained model. API tasks dropped by 5 points, so the skill does not transfer everywhere yet.</p>
@@ -105,16 +123,27 @@
 <p><a href="https://medium.com/@deependra.verma00" rel="noopener">All articles on Medium</a></p>
 </section>
 
-<section class="band teal" id="contact">
-<div><h2>Hiring for an AI team? Write to me.</h2>
-<p>I’m interested in AI lead and head-of-AI roles, including roles that need relocation.</p>
-<ul class="links"><li><a href="mailto:deependra.verma00@gmail.com">deependra.verma00@gmail.com</a></li><li><a href="https://www.linkedin.com/in/deependra-verma-artificial-intelligence/" rel="noopener">LinkedIn</a></li><li><a href="https://github.com/DeependraVerma" rel="noopener">GitHub</a></li><li><a href="https://www.kaggle.com/deependraverma13" rel="noopener">Kaggle</a></li></ul></div>
-<form action="https://formsubmit.co/deependra.verma00@gmail.com" method="POST">
-<label for="name">Your name</label><input id="name" name="name" autocomplete="name" required>
-<label for="email">Your email</label><input id="email" name="email" type="email" autocomplete="email" required>
-<label for="message">Message</label><textarea id="message" name="message" rows="5" required></textarea>
+<section class="contact" id="contact">
+<span class="giant g2" data-p="-.16" aria-hidden="true">Hello</span><span class="orb o5" data-p=".12" aria-hidden="true"></span>
+<div class="talk"><h2>Hiring for an AI team? Let’s talk.</h2>
+<p>I’m interested in AI lead and head-of-AI roles, including ones that need relocation.</p>
+<p class="mail"><a href="mailto:deependra.verma00@gmail.com">deependra.verma00@gmail.com</a><button type="button" id="copy">Copy email</button></p>
+<ul class="ways">
+<li><a href="https://www.linkedin.com/in/deependra-verma-artificial-intelligence/" rel="noopener"><strong>LinkedIn</strong><span>Career history and posts</span></a></li>
+<li><a href="https://github.com/DeependraVerma" rel="noopener"><strong>GitHub</strong><span>Code and research</span></a></li>
+<li><a href="https://medium.com/@deependra.verma00" rel="noopener"><strong>Medium</strong><span>Articles</span></a></li>
+<li><a href="https://www.kaggle.com/deependraverma13" rel="noopener"><strong>Kaggle</strong><span>Notebooks and datasets</span></a></li></ul>
+<p class="place">Gurugram, India (UTC+5:30)<span id="clock"></span></p></div>
+<form id="form" action="https://formsubmit.co/deependra.verma00@gmail.com" method="POST">
+<h3>Send me a message</h3>
+<fieldset><legend>What is it about?</legend>
+<label class="pick"><input type="radio" name="topic" value="A job" checked><span>A job</span></label><label class="pick"><input type="radio" name="topic" value="A project"><span>A project</span></label><label class="pick"><input type="radio" name="topic" value="Something else"><span>Something else</span></label></fieldset>
+<div class="two"><p><label for="name">Your name</label><input id="name" name="name" autocomplete="name" required></p>
+<p><label for="email">Your email</label><input id="email" name="email" type="email" autocomplete="email" required></p></div>
+<label for="message">Message</label><textarea id="message" name="message" rows="5" placeholder="The role, the team and where it is based" required></textarea>
 <input type="hidden" name="_subject" value="Message from your portfolio">
 <button class="btn" type="submit">Send message</button>
+<p id="status" role="status"></p>
 </form>
 </section>
 </main>
