@@ -135,7 +135,7 @@ main>.hero{position:sticky;top:56px;height:calc(100vh - 56px);min-height:0}
 .note{margin-top:28px;font-size:15px;color:#cfe3df}
 /* other products */
 .others dl{grid-template-columns:repeat(6,1fr);gap:0 4vw}
-.others dl div{border-color:#a9cbc5;grid-column:span 2}.others dl div:nth-child(-n+2){grid-column:span 3}
+.others dl div{border-color:#a9cbc5;grid-column:span 3}
 .others dd{color:var(--soft)}
 #projects{padding-top:clamp(56px,8vw,112px)}
 /* thread */
